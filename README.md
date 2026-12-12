@@ -1,4 +1,4 @@
-# Local coding agent demo
+# Local coding agent demo.
 
 A tiny Python project for testing a fully local coding agent: [OpenCode](https://opencode.ai) running on an open-weight model through [Ollama](https://ollama.com).
 
